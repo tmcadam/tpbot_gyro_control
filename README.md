@@ -1,10 +1,5 @@
-This has some tools for working with Microbit with Micropython.
+# TPBOT GYRO CONTROL
 
-## Sync dir and reboot
+### Using an additional gyro to stabilize the direction of the Elecfreaks TPBOT
 
-This is the basic use case, and basically copies all files in a src dir to the board and restarts
-
-## Enter REPL
-
-
-## Upload Micropython
+This adds a MPU6050 gyro to the Elecfreaks TPBOT educational robot. Without wheel encoders this robot has some limitations. This modification allows it to travel in a straight line and make angled turns i.e turn 90 degrees clockwise.
